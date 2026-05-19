@@ -1,0 +1,5 @@
+print("inicio de proyecto")
+nombre = input("ingrese su nombre: ")
+edad = int(input("ingrese su edad: "))
+print("Hola", nombre)
+print("Tu edad es:", edad)
